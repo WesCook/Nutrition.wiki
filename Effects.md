@@ -21,3 +21,7 @@ All fields except for `nutrient` and `enabled` are required.
     "enabled": false                  // Will this effect be active or not
 }
 ```
+
+The `detect` field offers various modes to check against nutrition levels.  `detect=any`, for instance, will apply the potion effect if any nutrient is within the threshold (between `minimum` and `maximum` values).
+
+![Effects](https://github.com/WesCook/Nutrition/blob/1.10/screenshots/effects.png "Effects")
