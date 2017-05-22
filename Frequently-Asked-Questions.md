@@ -1,5 +1,3 @@
-## FAQ
-
 ### How is nutrition calculated?
 
 A food's nutrition value is determined primarily by its hunger value.  The number of half-drumsticks determines the base value.  This value is then halved, and multiplied by a factor specified in the config file (default 1.0).  Finally, a loss value is subtracted for each additional nutrient a food includes, which can also be configured.
