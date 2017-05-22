@@ -1,8 +1,12 @@
-Effects are customizable potion effects that are applied based on nutrition levels.  They are applied if the conditions of the effect are met.
+Effects are customizable potion effects that are applied based on nutrition levels.  They are applied if all the conditions of the effect are met.
+
+Any potion that has been registered in the potion registry may be used.  For instance, `hungeroverhaul:wellfed` can be used if the [Hunger Overhaul](https://github.com/progwml6/HungerOverhaul) mod is loaded.  The `amplifier` field determines the strength of the potion.
+
+Each effect specifies conditions which must be met for the potion to be applied.  The required nutrients must be within the threshold (between `minimum` and `maximum` values), and the effect must be enabled.
+
+The `detect` field offers various modes to check against nutrition levels.  `detect=any`, for instance, will apply the potion effect if any nutrient is within the threshold.
 
 Effects are defined in the `/config/nutrition/effects` directory.  Each .json file defines a new effect.
-
-All fields except for `nutrient` and `enabled` are required.
 
 ```
 {
@@ -22,6 +26,6 @@ All fields except for `nutrient` and `enabled` are required.
 }
 ```
 
-The `detect` field offers various modes to check against nutrition levels.  `detect=any`, for instance, will apply the potion effect if any nutrient is within the threshold (between `minimum` and `maximum` values).
+All fields except for `nutrient` and `enabled` are required.
 
 ![Effects](https://github.com/WesCook/Nutrition/blob/1.10/screenshots/effects.png "Effects")
