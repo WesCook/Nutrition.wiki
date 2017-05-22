@@ -6,3 +6,5 @@ These two subfolders contain .json files.  Their format is covered on their resp
 
 * [Nutrients](/WesCook/Nutrition/wiki/Nutrients)
 * [Effects](/WesCook/Nutrition/wiki/Effects)
+
+You can delete `nutrition.cfg`, the `/nutrients` directory, or the `/effects` directory to regenerate those files on next game launch.
