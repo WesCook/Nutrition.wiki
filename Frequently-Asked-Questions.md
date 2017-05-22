@@ -1,0 +1,29 @@
+## FAQ
+
+### How is nutrition calculated?
+
+A food's nutrition value is determined primarily by its hunger value.  The number of half-drumsticks determines the base value.  This value is then halved, and multiplied by a factor specified in the config file (default 1.0).  Finally, a loss value is subtracted for each additional nutrient a food includes, which can also be configured.
+
+For instance, Steak has a base food value of 8 (4 drumsticks).  This is halved (4.0), and then multiplied by the config value (still 4.0).  As Steak only has one nutrient (Protein), no loss is applied.  A value of 4.0% is added to Protein.
+
+Rabbit Stew has a base food value of 10 (5 drumsticks).  This is halved (5.0), and multiplied by the config value (still 5.0).  However because Rabbit Stew has two nutrients, a default loss penalty of 15% is applied.  A total of 4.25% is then added to both Protein and Vegetable.
+
+Cakes always have a base value of 2.  Their final value is still dependent on nutrient count and other multipliers.
+
+The complete formula is as follows:
+
+`Math.max(0, (food_value * 0.5 * nutrition_multiplier) - ((food_value * 0.5 * nutrition_multiplier) * (loss_per_nutrient / 100) * (nutrients_in_food - 1)))`
+
+### How do you add localizations for nutrients?
+
+Localization support can be added using the standard Resource Pack system.  For modpack authors who would like include localization support without requiring resource packs, the mod [Resource Loader](https://minecraft.curseforge.com/projects/resource-loader) can be used.
+
+The format for nutrients is as follows:
+
+```
+nutrient.nutrition:grain=Grain
+nutrient.nutrition:fruit=Fruit
+nutrient.nutrition:vegetable=Vegetable
+nutrient.nutrition:protein=Protein
+nutrient.nutrition:dairy=Dairy
+```
