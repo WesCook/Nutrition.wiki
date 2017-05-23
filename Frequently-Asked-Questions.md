@@ -12,6 +12,12 @@ The complete formula is as follows:
 
 `Math.max(0, (food_value * 0.5 * nutrition_multiplier) - ((food_value * 0.5 * nutrition_multiplier) * (loss_per_nutrient / 100) * (nutrients_in_food - 1)))`
 
+### What is the Toughness potion effect?
+
+Toughness is a custom potion effect added by Nutrition.  Each level will grant an additional two hearts, and slightly increase attack speed.  This is to give the sense of getting stronger as you become well-nourished.
+
+With default configs, one level of Toughness is granted for every nutrient above 90%.
+
 ### How do you add localizations for nutrients?
 
 Localization support can be added using the standard Resource Pack system.  For modpack authors who would like include localization support without requiring resource packs, the mod [Resource Loader](https://minecraft.curseforge.com/projects/resource-loader) can be used.
