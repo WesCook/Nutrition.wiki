@@ -1,0 +1,5 @@
+[Home](/WesCook/Nutrition/wiki)  
+[FAQ](/WesCook/Nutrition/wiki/Frequently-Asked-Questions)  
+[Configuration](/WesCook/Nutrition/wiki/Configuration)  
+&nbsp;&nbsp; [Effects](/WesCook/Nutrition/wiki/Effects)  
+&nbsp;&nbsp; [Nutrients](/WesCook/Nutrition/wiki/Nutrients)
