@@ -31,3 +31,9 @@ nutrient.nutrition:vegetable=Vegetable
 nutrient.nutrition:protein=Protein
 nutrient.nutrition:dairy=Dairy
 ```
+
+### What types of foods are supported?
+
+Currently foods registered as `ItemFood` or `BlockCake` are supported.
+
+Cakes are a special exception as they can have separate item and block forms.  The item form is used for the tooltip, and the block form is used to actually add nutrition to your player when eaten.  So if the cake has both a block and item form, be sure to add them both to the nutrition list.
