@@ -12,6 +12,12 @@ The complete formula is as follows:
 
 `Math.max(0, (food_value * 0.5 * nutrition_multiplier) - ((food_value * 0.5 * nutrition_multiplier) * (loss_per_nutrient / 100) * (nutrients_in_food - 1)))`
 
+### What types of foods are supported?
+
+Currently foods registered as `ItemFood` or `BlockCake` are supported.
+
+Cakes are a special exception as they can have separate item and block forms.  The item form is used for the tooltip, and the block form is used to actually add nutrition to your player when eaten.  So if the cake has both a block and item form, be sure to add them both to the nutrition list.
+
 ### What is the Toughness potion effect?
 
 Toughness is a custom potion effect added by Nutrition.  Each level will grant an additional two hearts, and slightly increase attack speed.  This is to give the sense of getting stronger as you become well-nourished.
@@ -31,9 +37,3 @@ nutrient.nutrition:vegetable=Vegetable
 nutrient.nutrition:protein=Protein
 nutrient.nutrition:dairy=Dairy
 ```
-
-### What types of foods are supported?
-
-Currently foods registered as `ItemFood` or `BlockCake` are supported.
-
-Cakes are a special exception as they can have separate item and block forms.  The item form is used for the tooltip, and the block form is used to actually add nutrition to your player when eaten.  So if the cake has both a block and item form, be sure to add them both to the nutrition list.
