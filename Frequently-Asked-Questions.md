@@ -18,6 +18,12 @@ Currently foods registered as `ItemFood` or `BlockCake` are supported.
 
 Cakes are a special exception as they can have separate item and block forms.  The item form is used for the tooltip, and the block form is used to actually add nutrition to your player when eaten.  So if the cake has both a block and item form, be sure to add them both to the nutrition list.
 
+### Is this mod required on both the client and server?
+
+This mod is required on the server, and *highly recommended* on the client.
+
+The server will still track nutrition and apply effects, even if the client is fully vanilla.  However without the GUI this can only be communicated to the client through (op-only) commands and active effects.  Additionally, modded potion effects will not display on the client-side.
+
 ### What is the Toughness potion effect?
 
 Toughness is a custom potion effect added by Nutrition.  Each level will grant an additional two hearts, and slightly increase attack speed.  This is to give the sense of getting stronger as you become well-nourished.
