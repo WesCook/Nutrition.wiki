@@ -22,6 +22,7 @@ Effects are defined in the `/config/nutrition/effects` directory.  Each .json fi
                                       //   'cumulative': For each nutrient within the threshold, the amplifier increases by one
                                       //   'nutrient': A specific nutrient must be in the threshold (see below)
     "nutrient": "",                   // If detect=nutrient, this defines the nutrient ID checked against
+                                      // If detect!=nutrient, this defines the nutrient ID that is excluded from other detection modes
     "enabled": false                  // Will this effect be active or not
 }
 ```
