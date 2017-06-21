@@ -32,7 +32,7 @@ With default configs, one level of Toughness is granted for every nutrient above
 
 ### How do you add localizations for nutrients?
 
-Localization support can be added using the standard Resource Pack system.  For modpack authors who would like include localization support without requiring resource packs, the mod [Resource Loader](https://minecraft.curseforge.com/projects/resource-loader) can be used.
+Localization support can be added using the standard Resource Pack system.  For modpack authors who would like to include localization support without requiring resource packs, the mod [Resource Loader](https://minecraft.curseforge.com/projects/resource-loader) can be used.
 
 The format for nutrients is as follows:
 
