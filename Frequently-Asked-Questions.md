@@ -24,12 +24,6 @@ This mod is required on the server, and *highly recommended* on the client.
 
 The server will still track nutrition and apply effects, even if the client is fully vanilla.  However without the GUI this can only be communicated to the client through (op-only) commands and active effects.  Additionally, modded potion effects will not display on the client-side.
 
-### What is the Toughness potion effect?
-
-Toughness is a custom potion effect added by Nutrition.  Each level will grant an additional two hearts, and slightly increase attack speed.  This is to give the sense of getting stronger as you become well-nourished.
-
-With default configs, one level of Toughness is granted for every nutrient above 90%.
-
 ### How do you add localizations for nutrients?
 
 Localization support can be added using the standard Resource Pack system.  For modpack authors who would like to include localization support without requiring resource packs, the mod [Resource Loader](https://minecraft.curseforge.com/projects/resource-loader) can be used.
