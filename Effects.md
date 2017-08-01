@@ -28,6 +28,6 @@ Effects are defined in the `/config/nutrition/effects` directory.  Each .json fi
 }
 ```
 
-The `name`, `potion`, `amplifier`, `minimum`, `maximum`, and `detect` fields must be specified.
+The `name`, `potion`, `minimum`, `maximum`, and `detect` fields must be specified.
 
 ![Effects](https://github.com/WesCook/Nutrition/blob/1.10/screenshots/effects.png "Effects")
