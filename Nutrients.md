@@ -1,6 +1,6 @@
 Nutrients act as unique food groups.  Each nutrient contains a list of foods which increases that nutrient upon consumption.
 
-![Nutrition GUI](https://github.com/WesCook/Nutrition/blob/1.10/screenshots/gui.png "Nutrition GUI")
+![Nutrition GUI](https://github.com/WesCook/Nutrition/blob/1.12/screenshots/gui.png "Nutrition GUI")
 
 Nutrients are defined in the `/config/nutrition/nutrients` directory.  Each .json file defines a new nutrient.
 
