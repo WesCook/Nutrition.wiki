@@ -23,17 +23,3 @@ Cakes are a special exception as they can have separate item and block forms.  T
 This mod is required on the server, and *highly recommended* on the client.
 
 The server will still track nutrition and apply effects, even if the client is fully vanilla.  However without the GUI this can only be communicated to the client through (op-only) commands and active effects.  Additionally, modded potion effects will not display on the client-side.
-
-### How do you add localizations for nutrients?
-
-Localization support can be added using the standard Resource Pack system.  For modpack authors who would like to include localization support without requiring resource packs, the mod [Resource Loader](https://minecraft.curseforge.com/projects/resource-loader) can be used.
-
-The format for nutrients is as follows:
-
-```
-nutrient.nutrition:grain=Grain
-nutrient.nutrition:fruit=Fruit
-nutrient.nutrition:vegetable=Vegetable
-nutrient.nutrition:protein=Protein
-nutrient.nutrition:dairy=Dairy
-```
