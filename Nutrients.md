@@ -26,3 +26,17 @@ Nutrients are defined in the `/config/nutrition/nutrients` directory.  Each .jso
 ```
 
 The `name`, `icon`, and `color` fields must be specified.  Other fields are optional, however at least one food category should be included.
+
+### Localizations
+
+Localization support can be added using the standard Resource Pack system.  For modpack authors who would like to include localization support without requiring resource packs, the mod [Resource Loader](https://minecraft.curseforge.com/projects/resource-loader) can be used.
+
+The format for nutrients is as follows:
+
+```
+nutrient.nutrition:grain=Grain
+nutrient.nutrition:fruit=Fruit
+nutrient.nutrition:vegetable=Vegetable
+nutrient.nutrition:protein=Protein
+nutrient.nutrition:dairy=Dairy
+```
