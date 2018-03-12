@@ -8,8 +8,8 @@ With default configs, one level of Toughness is granted for every nutrient above
 
 ### Nourished
 
-Nourished is a potion effect which grants one additional heart per amplifier level.  This can be used to offer more control over player health, especially when combined with the `cumulative_modifier` field.
+Nourished is a potion effect which grants one additional half-heart per amplifier level.  This can be used to offer more control over player health, especially when combined with the `cumulative_modifier` field.
 
 ### Malnourished
 
-Malnourished is a potion effect which reduces one heart per amplifier level.  This can be used to offer more control over player health, especially when combined with the `cumulative_modifier` field.
+Malnourished is a potion effect which reduces one half-heart per amplifier level.  This can be used to offer more control over player health, especially when combined with the `cumulative_modifier` field.
