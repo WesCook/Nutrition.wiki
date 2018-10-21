@@ -10,7 +10,8 @@ Nutrients are defined in the `/config/nutrition/nutrients` directory.  Each .jso
     "icon": "minecraft:carrot",   // Item drawn in nutrient GUI
     "color": "72dd5a",            // Hexadecimal color used to draw for nutrient bar
     "decay": 2.5,                 // Override global decay multiplier
-    "enabled": false,             // Will this nutrient be active or not
+    "visible": true,              // Will this nutrient be visible in the GUI and tooltips
+    "enabled": false,             // Will this nutrient be loaded in-game
     "food": {                     //
         "oredict": [              // List of ore dictionary entries that are included in this nutrient
             "listAllveggie",      //
