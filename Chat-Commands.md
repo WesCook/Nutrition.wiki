@@ -1,45 +1,29 @@
-Nutrition supports chat commands for setting and getting specific nutrients from the server.  These will function with any server running Nutrition.
+Nutrition supports chat commands for editing player's nutrition live on the server.  Each command begins with `/nutrition`, and then a subcommand (eg. set or get).
 
-<details>
-<summary>Get nutrient</summary>
-Returns the value of the specified nutrient.
+---
 
-`/nutrition <player> get <nutrient>`
-</details>
+Return the value of the specified nutrient.  
+`/nutrition get <player> <nutrient>`
 
-<details>
-<summary>Set nutrient</summary>
-Sets the value of the specified nutrient.
+Set the value of the specified nutrient.  
+`/nutrition set <player> <nutrient> <value>`
 
-`/nutrition <player> set <nutrient> <value>`
-</details>
+Add the value to the specified nutrient.  
+`/nutrition add <player> <nutrient> <value>`
 
-<details>
-<summary>Add nutrient</summary>
-Adds the value to the specified nutrient.
+Subtract the value from the specified nutrient.  
+`/nutrition subtract <player> <nutrient> <value>`
 
-`/nutrition <player> add <nutrient> <value>`
-</details>
+Reset the value of just one, or all nutrients to their starting value.  Note: `<nutrient>` is an optional field.  
+`/nutrition reset <player> <nutrient>`
 
-<details>
-<summary>Subtract nutrient</summary>
-Subtracts the value from the specified nutrient.
+Reload nutrients and effects.  Functional in singleplayer but requires a client restart in multiplayer.  
+`/nutrition reload`
 
-`/nutrition <player> subtract <nutrient> <value>`
-</details>
-
-<details>
-<summary>Reset nutrient</summary>
-
-Resets the value of just one, or all nutrients to their starting value.  `<nutrient>` is an optional field.
-
-`/nutrition <player> reset <nutrient>`
-</details>
-
-&nbsp;
+---
 
 Notes:
 * `@p` or other selectors are accepted for player names.
+* Tab completion is available in-game.
 * Values must be a valid number from 0 to 100.  Decimal points are supported.
 * OP permissions (level 2) are required for any chat command.
-* Prior to v3.2.0, player names were not an accepted field.  Add, subtract, and reset were also introduced in this version.
