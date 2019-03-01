@@ -8,6 +8,8 @@ The `detect` field offers various modes to check against nutrition levels.  `det
 
 Cumulative mode will increase the potion's amplifier for each nutrient within the threshold.  It will be increased by the value defined in `cumulative_modifier`.
 
+Particle visibility can be configured by the `particles` field.  Accepted values are `transparent`, `translucent`, and `opaque`.  The latter two options also include a small potion status indicator on-screen.  Translucent particles use the softer beacon particle effect.  The default value is transparent.
+
 `nutrients` provides a list of nutrient IDs which the detection mode will check against.  If omitted, all nutrients will be included.
 
 Effects are defined in the `/config/nutrition/effects` directory.  Each .json file defines a new effect.
@@ -19,7 +21,7 @@ Effects are defined in the `/config/nutrition/effects` directory.  Each .json fi
     "amplifier": 0,                  // Potion strength
     "minimum": 75,                   // Minimum nutrition level to take effect
     "maximum": 100,                  // Maximum nutrition level to take effect
-    "detect": "any",                 // Accepted values:
+    "detect": "any",                 // Detection type.  Accepted values:
                                      //   'any': Any nutrient may be in the threshold
                                      //   'average': The average of all nutrients must be in the threshold
                                      //   'all': All nutrients must be in the threshold
@@ -29,6 +31,7 @@ Effects are defined in the `/config/nutrition/effects` directory.  Each .json fi
         "vegetable"                  //
     ],                               //
     "cumulative_modifier": 1,        // Amount to increase the amplifier by for each cumulative effect
+    "particles": "transparent",      // Particle visibility: 'transparent' (default), 'translucent', or 'opaque'
     "enabled": false                 // Will this effect be active or not
 }
 ```
